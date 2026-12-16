@@ -2,7 +2,7 @@
   "name": "nebula-markdown-editor",
   "version": "0.1.0",
   "type": "module",
-  "description": "Markdown online editor panel for DSH: split edit/preview, citations, floating outline, fullscreen preview, image/PlantUML dialogs and undo/redo.",
+  "description": "DSH port of the Markdown online editor used in Nebula Portal and ZTE co-claw: split edit/preview, citations, floating outline, fullscreen preview, image/PlantUML dialogs and undo/redo.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/unknown3310v0/nebula-markdown-editor.git"

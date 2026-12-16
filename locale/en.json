@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Markdown online editor",
-    "description": "A split Markdown editor with live preview: KaTeX math, highlighted code, Mermaid diagrams, citation badges, a floating outline, fullscreen preview, image and PlantUML dialogs, and import/copy/export.",
+    "description": "DSH port of the Markdown online editor used in Nebula Portal (nebulacoder.dev.zte.com.cn) and ZTE co-claw: split edit/preview, KaTeX, highlighted code, Mermaid, citations, floating outline, fullscreen preview, image/PlantUML dialogs and undo/redo.",
     "detail": "docs/DETAIL.md"
   }
 }

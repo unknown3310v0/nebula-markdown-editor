@@ -1,6 +1,8 @@
 # Markdown 在线编辑器
 
-左侧写作、右侧实时预览的 Markdown 工作台，作为侧边栏的一个面板常驻在应用内；界面与交互还原自原项目的 Markdown 在线编辑器页面。
+左侧写作、右侧实时预览的 Markdown 工作台，作为侧边栏的一个面板常驻在应用内。
+
+> 本插件是 **星云门户**（[Nebula 门户](https://nebulacoder.dev.zte.com.cn/)）与 **中兴 co-claw** 上同款「Markdown 在线编辑器」的 DSH 侧边栏移植版；界面、交互和默认示例文档均以原项目为基准。
 
 ## 能做什么
 

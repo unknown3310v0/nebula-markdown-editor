@@ -4,6 +4,12 @@ DSH 侧边栏 Markdown 在线编辑器插件：左编辑、右预览，界面和
 
 功能说明见 [`docs/DETAIL.md`](docs/DETAIL.md)。
 
+## 来源与原项目
+
+本插件是 **星云门户**（[Nebula 门户](https://nebulacoder.dev.zte.com.cn/)）以及 **中兴 co-claw** 上同款「Markdown 在线编辑器」的 DSH 侧边栏版本。界面、交互和默认示例文档均以原项目为基准；本仓库将其移植为 DSH 插件，保留分栏编辑/预览、Citation 引用、浮动目录、全屏预览、图片与 PlantUML 图表弹窗、主题切换等能力。
+
+在线入口：[星云门户](https://nebulacoder.dev.zte.com.cn/)
+
 ## 目录结构
 
 ```

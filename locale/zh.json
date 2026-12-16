@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Markdown 在线编辑器",
-    "description": "左右分栏的 Markdown 在线编辑器：实时预览支持 KaTeX 公式、代码高亮、Mermaid 图表与浮动目录，带 Citation 引用、全屏预览、图片与 PlantUML 图表弹窗，可导入、复制或导出文档。",
+    "description": "星云门户 / 中兴 co-claw 同款的 Markdown 在线编辑器 DSH 插件：左右分栏、实时预览（KaTeX、代码高亮、Mermaid）、Citation 引用、浮动目录、全屏预览、图片与 PlantUML 图表弹窗、撤销重做。",
     "detail": "docs/DETAIL.md"
   }
 }
