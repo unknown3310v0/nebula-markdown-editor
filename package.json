@@ -1,6 +1,6 @@
 {
   "name": "nebula-markdown-editor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "DSH port of the Markdown online editor used in Nebula Portal and ZTE co-claw: split edit/preview, citations, floating outline, fullscreen preview, image/PlantUML dialogs and undo/redo.",
   "repository": {
