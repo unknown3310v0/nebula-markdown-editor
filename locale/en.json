@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Markdown online editor",
+    "description": "A split Markdown editor with live preview: KaTeX math, highlighted code, Mermaid diagrams, citation badges, a floating outline, fullscreen preview, image and PlantUML dialogs, and import/copy/export.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,5 @@
+# nebula-markdown-editor：侧边栏 Markdown 在线编辑器面板。
+# 行名必须是裸包名，浏览器半区才会挂上（子路径行不会被当成 client 加载源）。
+- insert:
+    - id: markdown-editor
+      name: 'nebula-markdown-editor'
