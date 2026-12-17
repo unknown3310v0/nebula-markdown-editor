@@ -70,6 +70,8 @@ dsh plugin --profile <profile> add nebula-markdown-editor
 
 或在应用内 **插件 → 添加插件 → 本地目录**。
 
+兼容性：`engines.dsh` 声明支持 `>=0.2.0-rc.1 <0.4.0-0`（覆盖 DSH 0.2.x / 0.3.x 及其预发布版本）。
+
 ## 设计要点
 
 - **渲染内核锁定 markstream-vue（Vue 3）**，通过 `vueHost.ts` 挂在 React 面板里。
