@@ -22,6 +22,7 @@ npm pack --dry-run
 - `src/client/previewDom.ts` 依赖 markstream-vue 的 DOM 类名和结构；升级渲染器时请重点检查 Citation、目录锚点、PlantUML 按钮和 Mermaid 状态检查。
 - 编辑行为集中在 `textEdits.ts`，撤销栈集中在 `history.ts`；修改选区/快捷键/撤销逻辑时同步补充 `tests/`。
 - 不新增不必要的大体积运行时依赖；Mermaid / PlantUML 引擎继续复用宿主提供的运行时或代理。
+- `package-lock.json` 的 `resolved` 地址必须指向公网 `https://registry.npmjs.org/`；不要提交指向内网 registry 的锁文件。
 - 用户可见的默认示例文档保持与原项目一致，修改前确认是产品决定而非顺手编辑。
 
 ## 分支、提交与 PR

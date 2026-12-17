@@ -14,6 +14,7 @@
 
 - 重构 README：增加功能概览、兼容性、旧包名迁移、插件市场入口和维护文档链接。
 - 补充 `awesome-dsh-plugin` 收录所需的条目 YAML 与提交前检查清单。
+- `package-lock.json` 的 tarball 地址改为公网 npm 源，确保 GitHub Actions 和外部贡献者可直接 `npm ci`。
 
 ## [0.1.2] - 2026-12-17
 
