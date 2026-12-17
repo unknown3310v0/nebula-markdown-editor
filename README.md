@@ -1,14 +1,98 @@
 # nebula-markdown-editor
 
+[![npm version](https://img.shields.io/npm/v/nebula-markdown-editor.svg)](https://www.npmjs.com/package/nebula-markdown-editor)
+[![CI](https://github.com/unknown3310v0/nebula-markdown-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/unknown3310v0/nebula-markdown-editor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/unknown3310v0/nebula-markdown-editor/blob/main/LICENSE)
+
 DSH 侧边栏 Markdown 在线编辑器插件：左编辑、右预览，界面和功能还原自原项目的 Markdown 在线编辑器页面（分栏、Citation 引用、浮动目录、全屏预览、图片/PlantUML 图表弹窗、撤销重做）。
 
-功能说明见 [`docs/DETAIL.md`](docs/DETAIL.md)。
+完整功能列表、使用说明与限制见 [`docs/DETAIL.md`](docs/DETAIL.md)。
+
+## 功能概览
+
+- **分栏编辑与实时预览**：拖拽分隔条调整宽度，窄屏自动改为上下布局；预览使用 markstream-vue，排版对齐 DSH 的 Markdown 内容尺度。
+- **快捷语法**：H1/H2、加粗、斜体、下划线、行内代码、代码块、引用、列表、待办、链接、图片、分隔线。
+- **预览能力**：KaTeX 公式、代码语法高亮（Vitesse 明暗主题）、表格、任务列表；Mermaid 代码块直接出图。
+- **图表与图片**：PlantUML 代码块可弹窗预览；图片点击进入大图灯箱，支持缩放、拖拽、重置、下载。
+- **Citation 引用**：底部配置来源 URL，正文中的 `[citation:n]` 渲染为可点击的圆形编号按钮。
+- **目录与全屏**：悬浮目录支持悬停/固定、点击跳转并同步编辑器选区；顶栏可打开全屏阅读层。
+- **文档操作**：导入本地 Markdown、复制全文、导出当前文档；支持撤销/重做；顶栏切换应用深色/浅色主题。
 
 ## 来源与原项目
 
 本插件是 **星云门户**（[Nebula 门户](https://nebulacoder.dev.zte.com.cn/)）以及 **中兴 co-claw** 上同款「Markdown 在线编辑器」的 DSH 侧边栏版本。界面、交互和默认示例文档均以原项目为基准；本仓库将其移植为 DSH 插件，保留分栏编辑/预览、Citation 引用、浮动目录、全屏预览、图片与 PlantUML 图表弹窗、主题切换等能力。
 
 在线入口：[星云门户](https://nebulacoder.dev.zte.com.cn/)
+
+## 安装
+
+### 从 npm 安装
+
+```bash
+dsh plugin --profile <profile> add nebula-markdown-editor
+```
+
+刚发布的版本在 24 小时内可能不会被 pnpm 直接解析到；需要立即尝鲜时写明版本号：
+
+```bash
+dsh plugin --profile <profile> add nebula-markdown-editor@0.1.2
+```
+
+也可以在应用内通过 **插件 → 添加插件** 搜索 `nebula-markdown-editor` 安装。
+
+### 本地开发目录
+
+```bash
+dsh plugin --profile <profile> add /path/to/nebula-markdown-editor
+```
+
+或在应用内 **插件 → 添加插件 → 本地目录**。
+
+### 打开方式
+
+左侧栏的 **Markdown 编辑器** 图标（面板标题为「Markdown 在线编辑器」）。
+
+### 兼容性
+
+`engines.dsh` 声明为 `>=0.2.0-rc.1 <0.4.0-0`，覆盖 DSH 0.2.x / 0.3.x 及其预发布版本。仓库内的构建与测试在 DSH 0.3.0-rc.3、Node 24 上验证；0.2.x 的 `theme` / `sidebar.panellist` / `main` 接口自 0.2.0-rc.1 起已存在。
+
+### 从旧包名迁移
+
+早期版本曾以本地链接包名 `dsh-markdown-editor` 安装。由于包已更名为 `nebula-markdown-editor`，继续启用旧条目会出现类似：
+
+```text
+client-modules: could not load "dsh-markdown-editor": loaded without registering "dsh-markdown-editor" via __ModuleLoader__.load
+```
+
+请先在 **插件** 面板移除或禁用旧的 `dsh-markdown-editor` 条目，再安装 `nebula-markdown-editor`。草稿仍沿用旧存储键，已有本地草稿不会因为改名丢失。
+
+## 插件市场上架
+
+上架资料、`awesome-dsh-plugin` 所需的条目 YAML 与提交前检查见 [`docs/MARKET.md`](docs/MARKET.md)。仓库内的市场卡片图标是 [`assets/icon-180.png`](https://raw.githubusercontent.com/unknown3310v0/nebula-markdown-editor/main/assets/icon-180.png)。
+
+## 文档
+
+- [`docs/DETAIL.md`](docs/DETAIL.md)：功能、使用方式与已知限制。
+- [`docs/MARKET.md`](docs/MARKET.md)：DSH 插件市场收录说明与提交材料。
+- [`CHANGELOG.md`](CHANGELOG.md)：版本变更记录。
+- [`CONTRIBUTING.md`](CONTRIBUTING.md)：开发、提交、兼容性维护与发布流程。
+- [`SECURITY.md`](SECURITY.md)：安全问题的私密报告方式。
+
+## 开发与测试
+
+```bash
+npm ci
+npm run build           # 同步渲染器 CSS，产出 lib/index.js 与 lib/client.js
+npm test                # 纯函数回归测试（node --test）
+npm pack --dry-run      # 检查 npm 包清单
+```
+
+CI 定义在 [`.github/workflows/ci.yml`](.github/workflows/ci.yml)，会执行 `npm ci`、构建、生成文件一致性检查、单元测试和打包检查。
+
+升级 `markstream-vue` 后必须重新 `npm run build`：它的样式表被生成进
+`src/client/markstreamStyles.ts` 并随构建一起刷新，否则升级只换 JS、不换 CSS。
+
+改完客户端代码后，刷新页面即可（构建产物由 Client 模块系统按 mtime 重新组合）。
 
 ## 目录结构
 
@@ -20,9 +104,15 @@ nebula-markdown-editor/
 ├── scripts/
 │   └── sync-renderer-css.mjs # 把 markstream-vue 的 CSS 生成进 src（构建前自动跑）
 ├── tests/                # 纯函数回归测试（node --test）
+├── assets/icon-180.png   # 插件市场卡片图标（位图）
 ├── icon.svg              # 侧栏图标与插件列表图标
 ├── locale/{zh,en}.json   # 插件标题/描述/详情
-├── docs/DETAIL.md        # 插件详情页正文
+├── docs/
+│   ├── DETAIL.md         # 插件详情页正文
+│   └── MARKET.md         # 插件市场上架资料
+├── .github/              # CI、issue/PR 模板、依赖更新
+├── CHANGELOG.md          # 版本记录
+├── CONTRIBUTING.md       # 贡献与维护规范
 ├── src/
 │   ├── index.ts          # Host 半（仅声明身份）
 │   └── client/
@@ -40,37 +130,6 @@ nebula-markdown-editor/
 │       └── defaultMarkdown.ts# 首屏示例文档
 └── lib/                  # 构建产物（不提交修改）
 ```
-
-## 开发
-
-```bash
-npm install
-npm run build           # 同步渲染器 CSS，产出 lib/index.js 与 lib/client.js
-npm test                # 纯函数回归测试
-```
-
-升级 `markstream-vue` 后必须重新 `npm run build`：它的样式表被生成进
-`src/client/markstreamStyles.ts` 并随构建一起刷新，否则升级只换 JS、不换 CSS。
-
-改完客户端代码后，刷新页面即可（构建产物由 Client 模块系统按 mtime 重新组合）。
-
-## 安装
-
-本地开发目录安装：
-
-```bash
-dsh plugin --profile <profile> add /path/to/nebula-markdown-editor
-```
-
-发布到 npm 后：
-
-```bash
-dsh plugin --profile <profile> add nebula-markdown-editor
-```
-
-或在应用内 **插件 → 添加插件 → 本地目录**。
-
-兼容性：`engines.dsh` 声明支持 `>=0.2.0-rc.1 <0.4.0-0`（覆盖 DSH 0.2.x / 0.3.x 及其预发布版本）。
 
 ## 设计要点
 
@@ -101,5 +160,13 @@ dsh plugin --profile <profile> add nebula-markdown-editor
 
 见 [`docs/DETAIL.md`](docs/DETAIL.md#已知限制)：本版只读（不落盘）、草稿存 `localStorage`、Mermaid 依赖应用里的图表插件、PlantUML 依赖应用的渲染代理。
 
-预览在输入停顿约 0.2 秒后刷新（持续输入时最长 0.5 秒），每次仍是全量渲染；
+预览在输入停顿约 0.2 秒后刷新（持续输入时最长约 0.5 秒），每次仍是全量渲染；
 大文档（数千行以上）的首次渲染和滚动会比中等文档慢。
+
+## 贡献、版本与发布
+
+提交代码前请阅读 [`CONTRIBUTING.md`](CONTRIBUTING.md)。版本演进记录在 [`CHANGELOG.md`](CHANGELOG.md)；发布到 npm 后请按其中流程打 tag 并核对 `latest` 版本。
+
+## 许可证
+
+MIT，见 [`LICENSE`](LICENSE)。
