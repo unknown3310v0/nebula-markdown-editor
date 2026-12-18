@@ -49,6 +49,7 @@ icon: https://raw.githubusercontent.com/unknown3310v0/nebula-markdown-editor/mai
 ## 说明
 
 - 市场卡片图标不使用 `icon.svg`：`awesome-dsh-plugin` 只接受 GitHub 托管的位图，`assets/icon-180.png` 已从插件图标生成。
+- `0.1.2` 于 2026-12-17 发布；发布满 24 小时前，pnpm 可能静默解析到更旧的 `0.1.1`。市场审核或安装验证请写精确版本 `nebula-markdown-editor@0.1.2`，并建议等 `0.1.2` 发布满 24 小时再提交条目。
 - 收录不代表安全审查；README 中的功能声明应保持真实、可核对。
 - 以后功能、名称、图标或仓库地址变化时，同步更新本文件、`README.md`、`locale/*.json` 和市场条目。
 
