@@ -54,7 +54,7 @@ dsh plugin --profile <profile> add /path/to/nebula-markdown-editor
 
 ### 兼容性
 
-`engines.dsh` 声明为 `>=0.2.0-rc.1 <0.4.0-0`，覆盖 DSH 0.2.x / 0.3.x 及其预发布版本。仓库内的构建与测试在 DSH 0.3.0-rc.3、Node 24 上验证；0.2.x 的 `theme` / `sidebar.panellist` / `main` 接口自 0.2.0-rc.1 起已存在。
+`engines.dsh` 声明为 `>=0.2.0-rc.1 <0.5.0-0`，覆盖 DSH 0.2.x / 0.3.x / 0.4.x 及其预发布版本（上界排除 0.5 的预发布）。仓库内的构建与测试在 Node 24 上验证；已在 DSH 0.4.0-rc.1 上验证插件装载与编辑器面板渲染；0.2.x 的 `theme` / `sidebar.panellist` / `main` 接口自 0.2.0-rc.1 起已存在。
 
 ### 从旧包名迁移
 

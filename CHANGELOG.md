@@ -12,6 +12,7 @@
 
 ### Changed
 
+- `engines.dsh` 上界放宽为 `<0.5.0-0`，覆盖 DSH 0.4.x 及其预发布版本；已在 0.4.0-rc.1 上验证插件装载与编辑器面板渲染。
 - 重构 README：增加功能概览、兼容性、旧包名迁移、插件市场入口和维护文档链接。
 - 补充 `awesome-dsh-plugin` 收录所需的条目 YAML 与提交前检查清单。
 - `package-lock.json` 的 tarball 地址改为公网 npm 源，确保 GitHub Actions 和外部贡献者可直接 `npm ci`。
@@ -34,4 +35,3 @@
 ### Added
 
 - 首个发布版本：DSH 侧边栏 Markdown 在线编辑器、分栏实时预览、Citation 引用、悬浮目录、全屏预览、图片/PlantUML 弹窗、导入/导出与撤销重做。
-
