@@ -65,7 +65,7 @@ await build({
   external: [
     'react', 'react-dom', 'react/jsx-runtime',
     'mermaid', 'katex/dist/contrib/mhchem', 'stream-diffs/markstream',
-    '@terrastruct/d2', '@antv/infographic',
+    '@terrastruct/d2', '@d2lang/d2', '@antv/infographic',
   ],
   // CSS from the renderer is replaced by the token-based stylesheet in styles.ts.
   loader: { '.css': 'empty' },
