@@ -33,7 +33,7 @@ npm pack --dry-run
   - `fix(preview): handle ...`
   - `docs(market): update ...`
   - `chore(ci): ...`
-  - `release: v0.1.2`
+  - `release: v0.1.3`
 - 一个 PR 只处理一个主题；不要在同一 PR 里混入无关重构。
 - PR 描述请说明变更内容、验证方式和兼容性影响；直接使用仓库的 PR 模板。
 - 合并前必须通过 CI；涉及 UI 的变更还需要在 DSH 中手动验证主要路径。
@@ -53,10 +53,10 @@ npm pack --dry-run
 当前声明：
 
 ```json
-"dsh": ">=0.2.0-rc.1 <0.4.0-0"
+"dsh": ">=0.2.0-rc.1 <0.5.0-0"
 ```
 
-DSH 的安装检查使用 `semver.satisfies(runtimeVersion, range, { includePrerelease: true })`，所以范围中的 `-0` 用于排除下一个主/次版本的预发布版本。扩宽或收窄范围前：
+当前已在 DSH 0.4.0-rc.1 上验证插件装载与编辑器面板渲染。DSH 的安装检查使用 `semver.satisfies(runtimeVersion, range, { includePrerelease: true })`，所以范围中的 `-0` 用于排除下一个主/次版本的预发布版本。扩宽或收窄范围前：
 
 1. 核对目标版本中 `theme.setTheme`、`sidebar.panellist`、`main` 槽位以及主题 DOM 属性是否存在；
 2. 在目标 DSH 版本中实际安装并打开面板，验证基本编辑、预览、主题和目录；
@@ -122,4 +122,3 @@ DSH 的安装检查使用 `semver.satisfies(runtimeVersion, range, { includePrer
 ## 安全问题
 
 如果发现可能导致数据丢失、凭据泄露或其他安全问题，请不要在公开 issue 中贴出利用细节；请先通过 GitHub 仓库的私密漏洞报告渠道联系维护者，待修复后再公开说明。
-

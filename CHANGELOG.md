@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-29
+
 ### Added
 
 - GitHub Actions CI：构建、生成文件一致性、单元测试与 `npm pack --dry-run`。

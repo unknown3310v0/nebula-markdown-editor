@@ -5,7 +5,7 @@ DSH 插件市场（[dsh-market](https://github.com/dsh-market/dsh-market) / `dsh
 ## 已准备好的市场资料
 
 - 插件包名：`nebula-markdown-editor`
-- npm 上架版本：`0.1.2`
+- npm 上架版本：`0.1.3`
 - 仓库：[unknown3310v0/nebula-markdown-editor](https://github.com/unknown3310v0/nebula-markdown-editor)
 - 分类：`docs`（Docs & Rendering）
 - 市场卡片图标： [`assets/icon-180.png`](../assets/icon-180.png)（180×180，PNG；市场只接受 GitHub 图床上的位图）
@@ -33,7 +33,7 @@ icon: https://raw.githubusercontent.com/unknown3310v0/nebula-markdown-editor/mai
 
 - [ ] 仓库是公开的，且创建已满 1 天（本仓库创建于 2026-12-16 17:01 CST，2026-12-17 17:01 后满足）。
 - [ ] `package.json` 声明了 `dsh.bundle.patch`，且 `cordis.patch.yml` 存在。
-- [ ] 当前 `package.json` 与 npm `latest` 都能安装：`dsh plugin --profile <profile> add nebula-markdown-editor@0.1.2`。
+- [ ] 当前 `package.json` 与 npm `latest` 都能安装：`dsh plugin --profile <profile> add nebula-markdown-editor@0.1.3`。
 - [ ] 仓库已添加 GitHub topic `dsh-plugin`（在仓库主页 About 里编辑）。
 - [ ] 市场描述只陈述真实功能，不包含最高级或营销词。
 - [ ] `assets/icon-180.png` 能在 GitHub raw 地址公开访问。
@@ -49,7 +49,6 @@ icon: https://raw.githubusercontent.com/unknown3310v0/nebula-markdown-editor/mai
 ## 说明
 
 - 市场卡片图标不使用 `icon.svg`：`awesome-dsh-plugin` 只接受 GitHub 托管的位图，`assets/icon-180.png` 已从插件图标生成。
-- `0.1.2` 于 2026-12-17 发布；发布满 24 小时前，pnpm 可能静默解析到更旧的 `0.1.1`。市场审核或安装验证请写精确版本 `nebula-markdown-editor@0.1.2`，并建议等 `0.1.2` 发布满 24 小时再提交条目。
+- `0.1.3` 于 2026-12-29 发布；发布满 24 小时前，pnpm 可能静默解析到更旧的 `0.1.2`。市场审核或安装验证请写精确版本 `nebula-markdown-editor@0.1.3`，并建议等 `0.1.3` 发布满 24 小时再提交条目。
 - 收录不代表安全审查；README 中的功能声明应保持真实、可核对。
 - 以后功能、名称、图标或仓库地址变化时，同步更新本文件、`README.md`、`locale/*.json` 和市场条目。
-

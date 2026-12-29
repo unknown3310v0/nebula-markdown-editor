@@ -35,7 +35,7 @@ dsh plugin --profile <profile> add nebula-markdown-editor
 刚发布的版本在 24 小时内可能不会被 pnpm 直接解析到；需要立即尝鲜时写明版本号：
 
 ```bash
-dsh plugin --profile <profile> add nebula-markdown-editor@0.1.2
+dsh plugin --profile <profile> add nebula-markdown-editor@0.1.3
 ```
 
 也可以在应用内通过 **插件 → 添加插件** 搜索 `nebula-markdown-editor` 安装。
